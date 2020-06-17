@@ -1,5 +1,3 @@
-# Prvi commit:
-
 * Napravljeno postolje i zidovi
 * Napravljen cikica
 * Problemi sa kretanjem, nece u x osi da se krece
